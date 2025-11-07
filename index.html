@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Binary Converter & Pomodoro Timer | By Xiu181007</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container">
+        <!-- Binary Converter Section -->
+        <section class="card converter">
+            <h2>Konverter Biner ↔ Huruf</h2>
+            <div class="input-group">
+                <textarea id="inputText" placeholder="Ketik teks atau kode biner di sini..." rows="4"></textarea>
+            </div>
+            <div class="button-group">
+                <button id="convertBtn" class="btn primary">Convert</button>
+                <button id="copyBtn" class="btn secondary">Copy</button>
+                <button id="clearBtn" class="btn secondary">Clear</button>
+            </div>
+            <div class="output-group">
+                <div id="outputText" class="output"></div>
+            </div>
+        </section>
+
+        <!-- Pomodoro Timer Section -->
+        <section class="card pomodoro">
+            <h2>Pomodoro Timer</h2>
+            <div class="timer-container">
+                <div class="timer-circle">
+                    <div class="progress-ring">
+                        <div id="timerDisplay" class="time">25:00</div>
+                    </div>
+                </div>
+                <div class="timer-controls">
+                    <button id="startBtn" class="btn primary">Start</button>
+                    <button id="pauseBtn" class="btn secondary" disabled>Pause</button>
+                    <button id="resetBtn" class="btn secondary">Reset</button>
+                </div>
+                <div class="timer-modes">
+                    <button id="workBtn" class="btn mode active">Work</button>
+                    <button id="shortBreakBtn" class="btn mode">Short Break</button>
+                    <button id="longBreakBtn" class="btn mode">Long Break</button>
+                </div>
+                <div class="timer-settings">
+                    <div class="setting">
+                        <label for="workTime">Work Duration (min):</label>
+                        <input type="number" id="workTime" value="25" min="1" max="60">
+                    </div>
+                    <div class="setting">
+                        <label for="shortBreakTime">Short Break (min):</label>
+                        <input type="number" id="shortBreakTime" value="5" min="1" max="30">
+                    </div>
+                    <div class="setting">
+                        <label for="longBreakTime">Long Break (min):</label>
+                        <input type="number" id="longBreakTime" value="15" min="1" max="60">
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
